@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "411600773995",
+    "project_id": "trackapp-b8297",
+    "storage_bucket": "trackapp-b8297.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:411600773995:android:518dbcc6510025e287a22e",
+        "android_client_info": {
+          "package_name": "com.example.test_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB75iGElOwDNz_42lI7UN7b30bDTL3ysaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
