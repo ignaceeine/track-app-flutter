@@ -1,6 +1,9 @@
 # Environment variables
 .env
 
+# Firebase config (contains API keys — regenerate with: flutterfire configure)
+lib/firebase_options.dart
+
 # Miscellaneous
 *.class
 *.log
